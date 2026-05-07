@@ -4,43 +4,8 @@ A premium, fully animated portfolio built with **React + TypeScript + Vite + Fra
 
 ---
 
-## 🗂 Folder Structure
+<img width="3230" height="1938" alt="image" src="https://github.com/user-attachments/assets/35c2305c-fc4f-410d-8bf1-58bd696b364a" />
 
-```
-harshit-portfolio/
-├── public/
-│   ├── favicon.svg
-│   └── Harshit_Dayani_Resume.pdf   ← Place your resume PDF here
-├── src/
-│   ├── components/
-│   │   ├── Cursor.tsx
-│   │   ├── Loader.tsx
-│   │   ├── Navbar.tsx
-│   │   ├── Hero.tsx
-│   │   ├── About.tsx
-│   │   ├── Skills.tsx
-│   │   ├── Projects.tsx
-│   │   ├── Experience.tsx
-│   │   ├── Certifications.tsx
-│   │   ├── Contact.tsx
-│   │   └── Footer.tsx
-│   ├── data/
-│   │   └── index.ts          ← All portfolio content lives here
-│   ├── hooks/
-│   │   ├── useCursor.ts
-│   │   └── useReveal.ts
-│   ├── styles/
-│   │   └── globals.css
-│   ├── App.tsx
-│   └── main.tsx
-├── index.html
-├── package.json
-├── tailwind.config.js
-├── postcss.config.js
-├── tsconfig.json
-├── tsconfig.node.json
-└── vite.config.ts
-```
 
 ---
 
