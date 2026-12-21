@@ -1,21 +1,102 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Harshit Dayani — Senior Software Engineer | AI & MCP Specialist</title>
-    <meta name="description" content="Senior Software Engineer with 6+ years experience in full stack development, Angular, React, Node.js, and AI engineering with Anthropic Claude API and MCP." />
-    <meta name="keywords" content="Harshit Dayani, Senior Software Engineer, Full Stack Developer, AI Engineer, MCP, Anthropic Claude, React, Angular, Node.js" />
-    <meta property="og:title" content="Harshit Dayani — Senior Software Engineer" />
-    <meta property="og:description" content="Full Stack Developer & AI/MCP Specialist. 6+ years building production systems across 5 industries." />
-    <meta property="og:type" content="website" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harshit Dayani, full-stack and AI engineer</title>
+<meta name="description" content="Harshit Dayani builds web products with Angular, React, Node.js, Python and AI. Seven years in development, ready to ship.">
+<meta name="theme-color" content="#0d0806">
+<meta property="og:title" content="Harshit Dayani, full-stack and AI engineer">
+<meta property="og:description" content="Seven years in development, ready to ship.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://harshitt-dev.vercel.app/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/src/root.css">
+<link rel="stylesheet" href="/src/style.css">
+<script>document.documentElement.classList.add(matchMedia('(prefers-reduced-motion: reduce)').matches ? 'still' : 'intro')</script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to content</a>
+<header id="bar" data-mode="hero">
+  <a class="name" href="#top">Harshit Dayani</a>
+  <nav aria-label="Main">
+    <i class="marker" aria-hidden="true"></i>
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="/Harshit-Dayani-Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+    <a class="cta" href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+  <section class="launch" id="top" aria-label="Introduction">
+    <canvas class="board" aria-hidden="true"></canvas>
+    <canvas class="fx" aria-hidden="true"></canvas>
+    <div class="launch-text">
+      <div>
+        <h1><span class="w-full">Full-stack</span> <span class="w-and">and</span> <span class="w-ai">AI</span> <span class="w-eng">engineer</span></h1>
+        <p>Seven years in development, ready to ship.</p>
+      </div>
+      <a class="down" href="#work" aria-label="See my work"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 3V22M4.5 13.5L13 22L21.5 13.5"/></svg></a>
+    </div>
+  </section>
+
+  <section class="work" id="work" aria-labelledby="work-title" aria-roledescription="carousel">
+    <canvas class="work-3d" aria-hidden="true"></canvas>
+    <div class="work-head">
+      <h2 id="work-title">What I’ve built so far</h2>
+      <p>The models are illustrations with sample data.</p>
+    </div>
+    <div class="stops"></div>
+    <div class="work-ctl">
+      <div class="timeline" role="group" aria-label="Choose a project"></div>
+      <div class="work-btns">
+        <button id="prev" aria-label="Previous project"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M20 11H3M10 4L3 11L10 18"/></svg></button>
+        <button id="hold" aria-label="Pause the tour"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path class="pause" d="M7.5 4V18M14.5 4V18" stroke-width="3.4"/><path class="play" d="M6.5 3.5L18 11L6.5 18.5Z" fill="currentColor" stroke-linejoin="round"/></svg></button>
+        <button id="next" aria-label="Next project"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M2 11H19M12 4L19 11L12 18"/></svg></button>
+      </div>
+    </div>
+    <p class="sr" aria-live="polite" id="work-said"></p>
+  </section>
+
+  <section class="experience" id="experience" aria-labelledby="exp-title">
+    <h2 class="rise" id="exp-title">Experience</h2>
+    <div class="exp-grid">
+      <p class="years"><i></i><i></i><i></i><i></i><strong>7+</strong> years</p>
+      <ol class="jobs">
+        <li class="bar" aria-hidden="true"></li>
+        <li class="job"><h3>MND, Full Stack and AI Engineer</h3><span>May 2026 to now</span><p class="domain">Fixed income technology</p><p>I build the internal tools a global investment management firm relies on. I replaced a slow manual database check with a tool that shows which fields are still in use, and shipped a release tracker fed by Azure DevOps. I also worked on the pipeline that brings municipal bond disclosures to portfolio managers. I deploy to Azure with Docker and Kubernetes.</p></li>
+        <li class="job"><h3>Zemoso, Senior Software Engineer III</h3><span>2022 to 2026</span><p class="domain">Industrial analytics</p><p>I owned features end to end across 4+ major releases. I led the measurement panel where users plot and compare readings, built fast APIs over complex data in PostgreSQL, ran Python microservices, and automated data pipelines that 5+ services depend on. I drove the Angular 16 upgrade through 20+ dependency issues, led the move of 3 GitHub repositories with zero downtime, and resolved 15+ security issues.</p></li>
+        <li class="job"><h3>NeoSOFT, Software Engineer</h3><span>2021 to 2022</span><p class="domain">Insurance</p><p>I built sign-in on Auth0, with its screens and account emails through SendGrid. I put 50+ types of API call on AWS Lambda so the app answered faster and scaled, and built a shared library of 20+ components used by 3 teams.</p></li>
+        <li class="job"><h3>CoffeeBeans, Software Developer</h3><span>2020 to 2021</span><p class="domain">Ed-tech</p><p>I built core features of an online learning platform in Angular, including the secure video player that delivers recorded classes to students and the admin module schools use to manage teachers and institutes.</p></li>
+        <li class="job"><h3>Hippo Cabs, Full Stack Developer</h3><span>2019 to 2020</span><p class="domain">Travel</p><p>I built the React screens riders use, live pick-up and drop-off tracking with Google Maps, route distances, alerts through REST APIs, and Razorpay payments for every booking.</p></li>
+      </ol>
+      <h3 class="spec-title">Specification</h3>
+      <dl class="spec">
+        <div><dt>Front end</dt><dd>Angular, React, TypeScript, JavaScript, D3.js, Material UI, micro frontends</dd></div>
+        <div><dt>Back end</dt><dd>Node.js, Express, Python, REST, GraphQL</dd></div>
+        <div><dt>AI</dt><dd>Claude API, MCP, RAG, agentic workflows, tool calling, prompt engineering, Cursor</dd></div>
+        <div><dt>Data</dt><dd>PostgreSQL, SQL, MySQL, MongoDB</dd></div>
+        <div><dt>Cloud</dt><dd>Azure, Kubernetes (AKS), Docker, AWS Lambda, Azure DevOps, Jenkins, ArgoCD</dd></div>
+        <div><dt>Certified</dt><dd>Five Anthropic certificates, including Claude with Anthropic API and MCP: Advanced Topics</dd></div>
+        <div><dt>Education</dt><dd>B.Tech in Computer Science, JECRC University, 2014 to 2018</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <h2 class="rise" id="contact-title">Put me to work</h2>
+    <i class="line" aria-hidden="true"></i>
+    <nav class="links" aria-label="Contact">
+      <i class="bar" aria-hidden="true"></i>
+      <a href="mailto:updates.toharshit@gmail.com">Email me</a>
+      <a href="https://linkedin.com/in/harshitdayani" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/harshitdayani" target="_blank" rel="noopener">GitHub</a>
+      <a href="/Harshit-Dayani-Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+    </nav>
+    <p>Based in Hyderabad. Available in 30 to 45 days, remote, hybrid or on-site.</p>
+  </section>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
 </html>

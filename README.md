@@ -1,81 +1,36 @@
-# Harshit Dayani — Portfolio
+# Harshit Dayani, portfolio
 
-A premium, fully animated portfolio built with **React + TypeScript + Vite + Framer Motion**.
+Live at **https://harshitt-dev.vercel.app**
 
----
+![The opening screen: a 3D circuit board with a chip for each technology](public/og.jpg)
 
-<img width="3230" height="1938" alt="image" src="https://github.com/user-attachments/assets/35c2305c-fc4f-410d-8bf1-58bd696b364a" />
+A single-page site in plain JavaScript, with 3D scenes drawn in three.js. There is no framework.
 
+## Run it
 
----
-
-## 🚀 Local Development
-
-### Prerequisites
-- Node.js 18+ 
-- npm 9+
-
-### Steps
+Needs Node.js 20.19 or later (22.12 or later on version 22).
 
 ```bash
-# 1. Install dependencies
 npm install
-
-# 2. Start dev server
 npm run dev
-
-# 3. Open in browser
-http://localhost:5173
 ```
 
----
+`npm run build` writes the finished site to `dist/`.
 
-## 🏗 Build for Production
+## Where things are
 
-```bash
-npm run build
-```
+| File | What it does |
+|---|---|
+| `index.html` | All the page text except the work section |
+| `src/stops.js` | Text for each project in the work section |
+| `src/main.js` | Header, scrolling and the work tour's controls |
+| `src/scene.js` | The 3D circuit board on the opening screen |
+| `src/intro.js` | The opening animation drawn over the board |
+| `src/work.js` | The 3D model for each project |
+| `src/root.css`, `src/style.css` | Colours, type and layout |
 
-Output will be in the `dist/` folder, ready to deploy.
+## Worth knowing
 
----
-
-## ☁️ Deploy to Vercel (Recommended — Free)
-
----
-
-## 🔧 How to Customize Content
-
-**All content is centralized in one file: `src/data/index.ts`**
-
-## 📄 Resume PDF
-
-Place your resume PDF in the `public/` folder and update `PERSONAL.resumeUrl`:
-```
-public/Harshit_Dayani_Resume.pdf
-```
-```ts
-resumeUrl: '/Harshit_Dayani_Resume.pdf'
-```
----
-
-## 🎨 Design Variations (Two Alternatives)
-
-### Variation 1 — Futuristic Terminal
-Swap `globals.css` colors to:
-- Background: `#000`
-- Accent: `#00ff41` (green)
-- Font: `JetBrains Mono` (monospace)
-- Add scanline overlay effect
-
-### Variation 2 — Minimal Elegant
-Swap to:
-- Background: `#fafaf8` (cream)
-- Text: `#1a1a1a`
-- Accent: `#2d2d2d`
-- Font: `Cormorant Garamond` (serif display)
-- Remove all glass effects, use thin borders
-
----
-
-Built with ❤️ by Harshit Dayani
+- **Loading:** the 3D code loads separately, so the page text never waits for it.
+- **Fallbacks:** visitors who prefer reduced motion, or whose browser has no WebGL, get a still picture and plain text.
+- **Speed:** the board is redrawn only when something on it changes. The opening plays at a lower resolution, then sharpens when it ends.
