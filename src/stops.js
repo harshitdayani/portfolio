@@ -1,4 +1,4 @@
-// The tools in the work section, oldest first. Every claim comes from the résumé.
+// The tools in the work section, oldest first. Every claim comes from the resume.
 export const STOPS = [
   { id: 'cab', color: '#ffc44d', when: 'Hippo Cabs, 2019', yr: '2019', tool: 'cab booking', q: 'Where is my cab?', a: 'I built the screens, live map and payments for a cab booking app. You see where your cab is, how far it has to go, and pay online.',
     uses: [['React', 'The screens you tap'], ['Google Maps', 'The live map and distance'], ['REST APIs', 'Sends you alerts'], ['Razorpay', 'Takes the payment']] },
